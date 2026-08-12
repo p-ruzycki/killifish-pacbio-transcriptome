@@ -3,8 +3,7 @@
 PacBio Kinnex long-read retinal transcriptome reconstruction and annotation for the African turquoise killifish (*Nothobranchius furzeri*).
 
 ## Overview
-
-This repository contains the processing pipeline and reference files used to generate an improved retinal transcriptome for the African turquoise killifish (*Nothobranchius furzeri*) using PacBio Kinnex long-read RNA sequencing.
+Publication: 
 
 PacBio long reads were processed using the Iso-Seq workflow, aligned to the NCBI 2024 *Nothobranchius furzeri* reference genome, and collapsed into nonredundant transcript models. Transcript models were evaluated and filtered using SQANTI3 with additional short-read RNA-seq support. Open reading frames were predicted using TransDecoder, followed by functional annotation using eggNOG-mapper.
 
