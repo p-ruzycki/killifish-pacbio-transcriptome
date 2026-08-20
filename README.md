@@ -223,6 +223,7 @@ PacBio Kinnex long-read RNA sequencing data generated in this study have been de
 
 - **NCBI BioProject:** PRJNA1511413
 - **SRA Run:** SRR40124706
+- **GEO accession:** GSE344270
 
 
 ---
